@@ -4,7 +4,7 @@
 </div>
 
 >
->#### Autor: Vinicius de Oliveira Chagas (vinicius.chagas@gertec.com.br)
+>#### Autor: Vinicius de Oliveira Chagas
 >
 >#### Data: Maio de 2026
 >
